@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Orfandade e Proteção Infantojuvenil"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Trajetória da Pesquisa
+      - about.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-title: "Nesta página"
+    code-fold: true
+    code-summary: "Ver código R"
+    df-print: paged
+
+editor: visual
+

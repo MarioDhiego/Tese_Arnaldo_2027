@@ -1,0 +1,149 @@
+---
+title: "Análise Descritiva"
+subtitle: "Caracterização da Amostra (n = 39)"
+---
+
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+source("Preparacao_Dados.R")
+
+
+library(knitr)
+library(DT)
+
+gerar_tabela_web <- function(df, vars_labels) {
+  lista <- lapply(names(vars_labels), function(v) {
+    df %>%
+      mutate(Categoria = replace_na(as.character(.data[[v]]), "Não informado")) %>%
+      count(Categoria, name = "n") %>%
+      mutate(
+        Total = sum(n),
+        `Pct (%)` = round(n / Total * 100, 1),
+        `IC 95%` = map2_chr(n, Total, ~{
+          bt <- binom.test(.x, .y)
+          sprintf("[%.1f%% - %.1f%%]", bt$conf.int[1]*100, bt$conf.int[2]*100)
+        }),
+        Variável = vars_labels[[v]]
+      ) %>%
+      select(Variável, Categoria, n, `Pct (%)`, `IC 95%`)
+  })
+  bind_rows(lista) %>%
+    datatable(options = list(pageLength = 25, dom = 'ft'), rownames = FALSE)
+}
+```
+
+
+
+:::{.panel-tabset}
+
+## 1.1 Sociodemográfica
+
+
+
+```{r}
+vars_dim1 <- c(
+  "x4_municipio"                 = "Município de Coleta",
+  "x10_sexo"                     = "Gênero",
+  "faixa_etaria"                 = "Faixa Etária (ECA)",
+  "x11_raca_cor"                 = "Cor/Raça",
+  "grau_de_escolaridade"         = "Nível de Escolaridade",
+  "x18_situacao_escolar_atual"   = "Situação Escolar",
+  "x14_registro_paterno"         = "Registro Paterno",
+  "x16_beneficio_sociais"        = "Benefício Social (Criança/Adolescente)",
+  "x17_familia_recebe_beneficio" = "Recebe Benefício Social (Família)"
+)
+
+criar_tabela_academica(dados, vars_dim1, "SOCIODEMOGRÁFICA")
+```
+
+
+
+
+## 1.2 Orfandade
+
+
+
+```{r}
+vars_dim2 <- c(
+  "orfandade_pad"   = "Situação de Orfandade",
+  "eai_negligencia" = "Negligência",
+  "eai_abandono"    = "Abandono",
+  "eai_viol_fisica" = "Violência Física",
+  "eai_viol_sexual" = "Violência Sexual",
+  "eai_viol_psico"  = "Violência Psicológica",
+  "eai_viol_domest" = "Exposição à Violência Doméstica/Comunitária",
+  "x68_uso_problematico_de_alcool_e_ou_outras_drogas_por_responsavel_ou_convivente_significativo" = "Uso de Álcool/Drogas por Responsável"
+)
+
+criar_tabela_academica(dados, vars_dim2, "ORFANDADE E ADVERSIDADES (EAI)")
+
+```
+
+
+## 1.3 Trajetória Escolar
+
+
+
+```{r}
+vars_dim3_esc <- c(
+  "x23_tipo_de_escola"                           = "Tipo de Escola",
+  "x20_defasagem_idade_serie"                    = "Defasagem Idade-Série",
+  "x21_historico_de_interrupcao_escolar"         = "Histórico de Interrupção Escolar",
+  "x24_historico_de_reprovacao_escolar"          = "Histórico de Reprovação Escolar",
+  "x25_atividades_extracurriculares_comunitarias" = "Atividades Extracurriculares/Comunitárias"
+)
+
+criar_tabela_academica(dados, vars_dim3_esc, "TRAJETÓRIA ESCOLAR E COMUNITÁRIA")
+```
+
+
+
+## 1.4 Medidas Protetivas
+
+
+
+```{r}
+vars_dim4 <- c(
+  "x5_arranjo_protetivo_atual"                            = "Arranjo Protetivo Atual",
+  "x46_procedencia_do_encaminhamento"                     = "Procedência do Encaminhamento",
+  "existe_pia_pad"                                        = "Existência de PIA Atualizado",
+  "x49_tempo_acumulado_em_medidas_ou_arranjos_protetivos" = "Tempo Acumulado em Medidas Protetivas",
+  "x52_ha_registro_de_atendimento_especifico_relacionado_a_experiencia_de_orfandade_perda_parental_luto" = "Atendimento Específico para Orfandade/Luto",
+  "x59_percepcao_tecnica_sobre_a_suficiencia_do_suporte_relacionado_a_orfandade_perda_parental_luto"    = "Suficiência do Suporte ao Luto"
+)
+
+criar_tabela_academica(dados, vars_dim4, "MEDIDAS PROTETIVAS E SUPORTE AO LUTO")
+```
+
+
+
+## 1.5 Rede de Apoio
+
+```{r}
+vars_dim5 <- c(
+  "x60_possui_cartao_do_sus"                         = "Possui Cartão do SUS",
+  "x65_acompanhamento_em_saude_mental"               = "Acompanhamento em Saúde Mental",
+  "x69_participa_de_atendimentos_periodicos_na_rede" = "Atendimentos Periódicos na Rede",
+  "x72_frequencia_dos_atendimentos"                  = "Frequência dos Atendimentos na Rede",
+  "x75_situacao_atual_em_relacao_ao_trabalho"        = "Situação em Relação ao Trabalho"
+)
+
+criar_tabela_academica(dados, vars_dim5, "SAÚDE, SAÚDE MENTAL E REDE")
+```
+
+
+:::
+
+
+
+
+
+
+
+
+
+
+
