@@ -4,22 +4,95 @@ project:
 
 website:
   title: "Orfandade e Proteção Infantojuvenil"
+  favicon: images/orfandade_geral.jpeg
+  site-url: "https://mariodhiego.github.io/Tese_Arnaldo_2027/"
+  repo-url: "https://github.com/MarioDhiego/Tese_Arnaldo_2027"
+  repo-actions: [source, issue]
+  open-graph:
+    image: images/orfandade_geral.jpeg
+    description: "Painel analítico e psicométrico da Tese de Doutorado sobre Orfandade, Experiências Adversas na Infância (EAI) e Medidas de Proteção na Mesorregião Metropolitana de Belém (PPGTPC/UFPA)."
+  search: true
+  page-navigation: true
+  back-to-top-navigation: true
+  bread-crumbs: true
+  reader-mode: true
+
   navbar:
     background: primary
-    left:
+    pinned: true
+    right:
+      - icon: file-earmark-pdf-fill
+        text: "Projeto de Tese"
+        href: Tese_Arnaldo.pdf   
+        target: _blank
+      - icon: database-fill-down
+        text: "Dataset"
+        href: Banco_Dados_Arnaldo_2026.xlsx
+        target: _blank
+
+  sidebar:
+    logo: images/orfandade_geral.jpeg
+    style: "docked"
+    search: true
+    collapse-level: 3
+    tools:
+      - icon: github
+        href: https://github.com/MarioDhiego/Tese_Arnaldo_2027
+        text: "Repositório GitHub"
+      - icon: linkedin
+        href: https://www.linkedin.com/in/mário-diego/
+        text: "LinkedIn"
+      - icon: instagram
+        href: https://instagram.com/Dhiego_Valente
+        text: "Instagram"  
+      - icon: envelope
+        href: mailto:arnaldo.predosa@ufpa.br
+        text: "Contato (Autor)"
+    contents:
       - href: index.qmd
-        text: Trajetória da Pesquisa
-      - about.qmd
+        text: "1.0 Proposta de Tese"
+      - href: introducao.qmd
+        text: "2.0 Introdução"
+      - href: about.qmd
+        text: "3.0 Análise Descritiva"
+      # Futuras abas recomendadas para o andamento do doutorado:
+      # - href: bivariadas.qmd
+      #   text: "4.0 Análises Bivariadas"
+      # - href: psicometria.qmd
+      #   text: "5.0 Psicometria e TRI"
+
+  page-footer:
+    left: "© 2026 GOMES, A. J. P."
+    right: "Framework Quarto & Linguagem R"
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: cosmo
+      dark: darkly
     css: styles.css
+    #include-after-body: contador-pdf.html
+    grid:
+      sidebar-width: 300px
+      body-width: 900px
+      margin-width: 500px
     toc: true
-    toc-title: "Nesta página"
+    toc-title: "SUMÁRIO"
+    toc-depth: 3
+    smooth-scroll: true
+    lightbox: true
     code-fold: true
-    code-summary: "Ver código R"
+    code-summary: "Script R"
     df-print: paged
-
-editor: visual
-
+    code-tools: false
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    lang: pt-BR
+    
+    
+    
+    
+    
+    
+    

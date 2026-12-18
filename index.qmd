@@ -1,52 +1,90 @@
 ---
 title: "Medidas de Proteção à Orfandade e Outras Experiências Adversas na Infância"
-subtitle: "Painel Analítico e Psicométrico "
+subtitle: "Painel Analítico e Psicométrico"
+author:
+  - name: "Arnaldo José Pedrosa Gomes (Doutorando)"
+    email: arnaldo.predosa@ufpa.br
+    orcid: 0000-0001-7262-3336
+    affiliations:
+      - name: "PPGTPC/UFPA"
+  - name: "Lília Iêda Chaves Cavalcante (Orientador)"
+    email: liliaccavalcante@gmail.com
+    orcid: 0000-0003-3154-0651 
+    affiliations:
+      - name: "PPGTPC/UFPA"
+  - name: "Ana Paula Galvão (Pesquisador Colaborador)"
+    email: ana.galvao@ufpa.br
+    orcid: 0000-0000-0000-000
+    affiliations:
+      - name: "PPGTPC/UFPA"   
+title-block-banner: false
 ---
 
-# 1.0 **Apresentação e Trajetória da Pesquisa**
+------------------------------------------------------------------------
 
-Esta plataforma reúne o portfólio de análises estatísticas, auditoria de dados e modelagem psicométrica da tese de doutorado desenvolvida por Arnaldo José Pedrosa Gomes, sob orientação da Prof.ª Dr.ª Lília Iêda Chaves Cavalcante, no Programa de Pós-Graduação em Teoria e Pesquisa do Comportamento (PPGTPC) da Universidade Federal do Pará (UFPA) — Área de Concentração: Ecoetologia, vinculada ao Laboratório de Ecologia do Desenvolvimento (LED) e ao Grupo de Estudos de Autores de Violência (GEAV).
+::: {.callout-note appearance="minimal"}
+**Sobre este Portfólio:** Esta plataforma reúne o portfólio de análises estatísticas, auditoria de dados e modelagem psicométrica da tese de doutorado desenvolvida por Arnaldo José Pedrosa Gomes, sob orientação da Prof.ª Dr.ª Lília Iêda Chaves Cavalcante, no Programa de Pós-Graduação em Teoria e Pesquisa do Comportamento (PPGTPC) da Universidade Federal do Pará (UFPA) — Área de Concentração: Ecoetologia, vinculada ao Laboratório de Ecologia do Desenvolvimento (LED) e ao Grupo de Estudos de Autores de Violência (GEAV).
 
 A investigação nasce da convergência entre a rigorosidade científica das ciências do comportamento e mais de uma década de atuação do autor na magistratura paraense — desde sua atuação inicial na Comarca de Anajás e em 14 comarcas do arquipélago do Marajó até a titularidade na Vara Única de Igarapé-Miri (PA). Essa trajetória permitiu testemunhar de forma recorrente como a orfandade (biológica e social) se entrelaça a outras Experiências Adversas na Infância (EAI) e como a efetividade das medidas protetivas previstas no Estatuto da Criança e do Adolescente (ECA) e na Política Nacional do Cuidado (Lei nº 14.843/2024) incide sobre os processos de resiliência infantojuvenil.
+:::
 
+------------------------------------------------------------------------
 
-# 2.0 **Tese Defendida e Objetivos**
-## 2.1 **Tese Central**
+# 1.0 **Tese Defendida e Objetivos**
+
+## 1.1 **Tese Central**
 
 A orfandade, enquanto experiência adversa na infância, pode tornar-se um catalisador de processos de resiliência quando a criança e o adolescente são inseridos em sistemas de proteção social que promovem interações positivas e contínuas entre os níveis bioecológicos (microssistema, mesossistema, exossistema e macrossistema). A qualidade das relações proximais estabelecidas nos contextos de cuidado exerce papel determinante na conversão da adversidade em trajetória de desenvolvimento resiliente.
 
-## 2.2 **Objetivos do Estudo**
+------------------------------------------------------------------------
 
-## 2.2.2 **Objetivo Geral**
+## 1.2 **Objetivos do Estudo**
+
+## 1.2.2 **Objetivo Geral**
 
 Investigar a orfandade como uma Experiência Adversa na Infância (EAI) a partir dos aspectos biopsicológicos e sociodemográficos de crianças e adolescentes órfãos (8 a 17 anos) na Mesorregião Metropolitana de Belém, compreendendo as medidas de proteção adotadas como contextos de desenvolvimento e seus efeitos nos processos de resiliência à luz da Teoria Bioecológica do Desenvolvimento Humano (TBDH — Modelo PPCT).
 
+------------------------------------------------------------------------
 
-## 2.2.3 **Objetivos Específicos:**
+## 1.2.3 **Objetivos Específicos:**
 
 - Analisar o arcabouço jurídico brasileiro (ECA, Lei nº 12.010/2009, Lei nº 13.509/2017 e Lei nº 14.843/2024) aplicado à proteção de crianças e adolescentes órfãos (Estudo 1);
 - Caracterizar o perfil biopsicológico, sociodemográfico e a exposição cumulativa às EAIs em órfãos biológicos e sociais sob diferentes arranjos protetivos (Estudo 2);
 - Mensurar os recursos individuais, relacionais e contextuais de resiliência por meio da escala Child and Youth Resilience Measure (CYRM-28) (Estudo 3);
-- Comparar comparativamente as trajetórias de adversidade e os níveis de resiliência entre os três contextos de proteção: Acolhimento Institucional, Guarda em Família Extensa e Adoção (Estudo 4).
+- Comparar as trajetórias de adversidade e os níveis de resiliência entre os três contextos de proteção: Acolhimento Institucional, Guarda em Família Extensa e Adoção (Estudo 4).
 
+------------------------------------------------------------------------
 
+# 2.0 **Material e Métodos**
 
+- **Cenário:** Mesorregião Metropolitana de Belém (PA), abrangendo municípios das microrregiões de Belém e Castanhal (atualmente com coleta consolidada em Igarapé-Miri, Belém, Ananindeua, Marituba e Benevides).
 
+- **Público-Alvo:** Crianças e adolescentes de 8 a 17 anos em situação de orfandade biológica (unilateral ou bilateral) ou orfandade social, distribuídos em três grupos ecológicos de cuidado:
 
+  - *Grupo 1:* Acolhimento Institucional;
+  - *Grupo 2:* Guarda com Família Extensa / Ampliada;
+  - *Grupo 3:* Adoção (concluída ou em estágio de convivência).
 
-# 3.0 **Material e Métodos**
+------------------------------------------------------------------------
 
+# 3.0 **Análise Estatística**
 
-- Cenário: Mesorregião Metropolitana de Belém (PA), abrangendo municípios das microrregiões de Belém e Castanhal (atualmente com coleta consolidada em Igarapé-Miri, Belém, Ananindeua, Marituba e Benevides).
+Todas as rotinas computacionais de saneamento, auditoria de integridade, visualização gráfica e modelagem estatística e psicométrica serão integralmente executadas no ambiente estatístico **R (versão 4.5)**, garantindo reprodutibilidade, rastreabilidade dos procedimentos e transparência científica por meio da integração dinâmica entre os scripts de análise e este painel Quarto. Dada a especificidade da população investigada — crianças e adolescentes em situação de vulnerabilidade e sob tutela institucional ou familiar, caracterizada metodologicamente como população de difícil acesso (*hard-to-reach population*) —, o plano analítico foi estruturado de maneira escalonada, respeitando o poder estatístico e os pressupostos paramétricos e não paramétricos compatíveis com cada estágio amostral.
 
-- Público-Alvo: Crianças e adolescentes de 8 a 17 anos em situação de orfandade biológica (unilateral ou bilateral) ou orfandade social, distribuídos em três grupos ecológicos de cuidado:
+------------------------------------------------------------------------
 
+## 3.1 **Análise Descritiva**
 
-# 4.0 **Análise Estatística **
-## 4.1 **Análise Descritiva**
-## 4.2 **Análise Multivariada**
+A etapa descritiva tem por finalidade traçar o perfil sociodemográfico, territorial, escolar, clínico, jurídico e de exposição às Experiências Adversas na Infância (EAI) dos participantes, bem como auditar a qualidade dos registros extraídos das fontes documentais (PJe, SNA, CRC-JUD e PIA). Inicialmente, procede-se à inspeção estrutural do banco de dados, identificando-se a natureza de cada variável (dicotômica, nominal, ordinal ou quantitativa), a padronização léxica de categorias textuais e a diferenciação entre dados ausentes operacionais (*missing values* por subnotificação documental) e não aplicabilidade estrutural decorrente de filtros condicionais do instrumento (como o módulo específico aplicado exclusivamente ao subgrupo em guarda com família extensa).
 
+Para fins de clareza expositiva e aderência ao modelo bioecológico, as variáveis são organizadas em dimensões temáticas apresentadas em tabelas hierárquicas no formato epidemiológico clássico. As variáveis categóricas são sumarizadas por meio de frequências absolutas ($n$) e relativas ($\%$), podendo ser complementadas por intervalos de confiança exatos de 95% estimados pelo método de Clopper-Pearson, recomendado para amostras reduzidas. As variáveis quantitativas (tais como idade atual, idade na primeira perda parental, idade de ingresso no arranjo protetivo atual, número de irmãos e o escore cumulativo de EAI) são avaliadas quanto à aderência à distribuição normal pelo teste de Shapiro-Wilk e pela inspeção de assimetria e curtose, sendo reportadas por média e desvio-padrão (quando simétricas) ou mediana e intervalo interquartil — IIQ (quando assimétricas). Adicionalmente, sugere-se a binarização dos indicadores de adversidade para o cálculo do **Índice Cumulativo de EAI** e a verificação das taxas de endosso e efeitos piso e teto (*floor* e *ceiling effects*) dos itens psicométricos.
 
+------------------------------------------------------------------------
 
+## 3.2 **Análise Multivariada**
 
+Com a ampliação progressiva da amostra e a incorporação integral dos escores provenientes do *ACE-IQ* e da escala *CYRM-28*, propõe-se a execução de técnicas bivariadas e multivariadas voltadas à compreensão integrada das relações entre risco acumulado, contextos protetivos e resiliência. Como ponte exploratória, recomenda-se a realização de comparações entre os arranjos protetivos (*Acolhimento Institucional*, *Guarda com Família Extensa* e *Adoção*) por meio de testes exatos de Fisher e qui-quadrado de Pearson (com simulação de Monte Carlo quando houver frequências esperadas reduzidas) para variáveis categóricas, além dos testes não paramétricos de Mann-Whitney e Kruskal-Wallis (com pós-teste de Dunn corrigido para múltiplas comparações) para escores contínuos e ordinais. A associação dose-resposta entre a carga cumulativa de adversidades, a precocidade da perda parental e os domínios de resiliência poderá ser testada via correlação de Spearman ($\rho$).
 
+Na esfera propriamente multivariada, sugere-se o emprego de modelos complementares: (i) **Regressão Logística Binária e Multinomial**, para estimar a razão de chances (*Odds Ratio*) de inserção em cada arranjo protetivo ou de desfechos dicotômicos de proteção/suporte ao luto em função de fatores sociodemográficos, da tipologia da orfandade (biológica versus social) e das EAIs; (ii) **Modelos Lineares Generalizados (GLM)** ou regressão múltipla robusta, adotando os escores de resiliência da CYRM-28 (total e subescalas individual, relacional e contextual) como variáveis dependentes; (iii) **Análise de Correspondência Múltipla (ACM)** e **Análise de Agrupamentos (*Cluster Analysis*)**, indicadas para revelar padrões e perfis empíricos de vulnerabilidade e proteção em dados majoritariamente categóricos; e (iv) **Modelagem Psicométrica Avançada**, contemplando Análise Fatorial Exploratória (AFE) e Confirmatória (AFC) com estimador robusto *Weighted Least Squares Mean and Variance Adjusted* (WLSMV) sobre matrizes tetracóricas e policóricas, fidedignidade pelo ômega de McDonald ($\omega$) e calibração via **Teoria de Resposta ao Item (TRI)** — modelos logístico de dois parâmetros (2PL) e de resposta gradual de Samejima (GRM) — visando aferir discriminação ($a$), gravidade ($b$) e Funcionamento Diferencial do Item (DIF) entre os diferentes contextos de medida protetiva.
+
+------------------------------------------------------------------------

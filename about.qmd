@@ -1,47 +1,33 @@
 ---
-title: "Análise Descritiva"
-subtitle: "Caracterização da Amostra (n = 39)"
+title: "ANÁLISE DESCRITIVA"
+subtitle: "Caracterização Preliminar da Amostra(n = 39)"
 ---
 
-
-
-
 ```{r setup, include=FALSE}
+
 knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
 source("Preparacao_Dados.R")
 
-
-library(knitr)
-library(DT)
-
-gerar_tabela_web <- function(df, vars_labels) {
-  lista <- lapply(names(vars_labels), function(v) {
-    df %>%
-      mutate(Categoria = replace_na(as.character(.data[[v]]), "Não informado")) %>%
-      count(Categoria, name = "n") %>%
-      mutate(
-        Total = sum(n),
-        `Pct (%)` = round(n / Total * 100, 1),
-        `IC 95%` = map2_chr(n, Total, ~{
-          bt <- binom.test(.x, .y)
-          sprintf("[%.1f%% - %.1f%%]", bt$conf.int[1]*100, bt$conf.int[2]*100)
-        }),
-        Variável = vars_labels[[v]]
-      ) %>%
-      select(Variável, Categoria, n, `Pct (%)`, `IC 95%`)
-  })
-  bind_rows(lista) %>%
-    datatable(options = list(pageLength = 25, dom = 'ft'), rownames = FALSE)
-}
 ```
 
+::: {.callout-note appearance="minimal"}
+Nota Metodológica sobre o Tamanho Amostral ($n = 39$): Os resultados a seguir correspondem à etapa exploratória preliminar de uma população de difícil acesso (hard-to-reach population), crianças e adolescentes em situação de orfandade sob medidas de proteção na Mesorregião Metropolitana de Belém. Em razão das barreiras éticas, institucionais e de consentimento familiar, a coleta encontra-se em andamento. Nesta fase, os dados são apresentados em cinco dimensões ecológicas, com foco em frequências absolutas ($n$), relativas ($\%$) e na inspeção do padrão de subnotificação documental (missing values).
+:::
+
+------------------------------------------------------------------------
+
+## 3.1 **Síntese Executiva da Amostra**
+
+- **Prevalência de Orfandade**: 84,6% ($n = 33$) vivenciam orfandade biológica (unilateral ou bilateral) ou social, com mediana de 3,5 anos de idade na primeira perda parental.
+- **Politraumatização Acumulada**: 100% da amostra acumula ao menos 1 experiência adversa na infância (EAI), com mediana de 3,0 adversidades simultâneas (IIQ: 2,0–4,5; amplitude de 1 a 8).
+- **Perfil Étnico-Racial**: 84,6% ($n = 33$) das crianças e adolescentes são negros (46,2% pretos e 38,5% pardos).
+- **Lacuna de Cuidado ao Luto**: Apenas 15,4% ($n = 6$) possuem registro de atendimento específico voltado à orfandade ou perda parental.
 
 
-:::{.panel-tabset}
+------------------------------------------------------------------------
 
-## 1.1 Sociodemográfica
-
-
+::: panel-tabset
+### 3.1.1 Sociodemográfica
 
 ```{r}
 vars_dim1 <- c(
@@ -59,12 +45,7 @@ vars_dim1 <- c(
 criar_tabela_academica(dados, vars_dim1, "SOCIODEMOGRÁFICA")
 ```
 
-
-
-
-## 1.2 Orfandade
-
-
+### 3.1.2 Orfandade e EAI
 
 ```{r}
 vars_dim2 <- c(
@@ -79,13 +60,9 @@ vars_dim2 <- c(
 )
 
 criar_tabela_academica(dados, vars_dim2, "ORFANDADE E ADVERSIDADES (EAI)")
-
 ```
 
-
-## 1.3 Trajetória Escolar
-
-
+### 3.1.3 Trajetória Escolar
 
 ```{r}
 vars_dim3_esc <- c(
@@ -99,11 +76,7 @@ vars_dim3_esc <- c(
 criar_tabela_academica(dados, vars_dim3_esc, "TRAJETÓRIA ESCOLAR E COMUNITÁRIA")
 ```
 
-
-
-## 1.4 Medidas Protetivas
-
-
+### 3.1.4 Medidas Protetivas
 
 ```{r}
 vars_dim4 <- c(
@@ -118,9 +91,7 @@ vars_dim4 <- c(
 criar_tabela_academica(dados, vars_dim4, "MEDIDAS PROTETIVAS E SUPORTE AO LUTO")
 ```
 
-
-
-## 1.5 Rede de Apoio
+### 3.1.5 Rede de Apoio
 
 ```{r}
 vars_dim5 <- c(
@@ -133,17 +104,18 @@ vars_dim5 <- c(
 
 criar_tabela_academica(dados, vars_dim5, "SAÚDE, SAÚDE MENTAL E REDE")
 ```
-
-
 :::
 
+------------------------------------------------------------------------
 
+## 3.2 **Resultados Preliminares**
 
+A análise descritiva dos 39 primeiros casos validados revela um cenário estrutural de vulnerabilidade cumulativa e desassistência institucional diante do luto infantil. Do ponto de vista sociodemográfico e territorial, a amostra concentra-se prioritariamente em Igarapé-Miri ($n = 14$; $35,9\%$) e Belém ($n = 12$; $30,8\%$), seguidos por Ananindeua ($n = 5$; $12,8\%$), Marituba ($n = 5$; $12,8\%$) e Benevides ($n = 3$; $7,7\%$). Observa-se equilíbrio entre os sexos feminino ($51,3\%$) e masculino ($48,7\%$) e predomínio expressivo da população negra (pretos e pardos somam $84,6\%$). A idade atual varia de 8 a 17 anos, com mediana de 13,0 anos (IIQ: $10,5\text{–}16,0$; Shapiro-Wilk $p = 0,0046$), distribuindo-se majoritariamente entre adolescentes (69,2% têm 12 anos ou mais).
 
+Na dimensão da orfandade e das experiências adversas (EAI), os dados evidenciam que a perda parental raramente ocorre de forma isolada. Além dos elevados índices de orfandade paterna ($30,8\%$) e bilateral ($30,8\%$), sobressaem a negligência ($59,0\%$), o uso problemático de álcool e/ou drogas por responsável ($48,7\%$), a violência física ($38,5\%$) e o abandono ($35,9\%$). Quando convertidos em variáveis indicadoras, tais eventos resultam em uma mediana de 3,0 adversidades acumuladas por participante. Do ponto de vista desenvolvimental, destaca-se uma janela crítica de risco: a mediana de idade na primeira perda parental foi de 3,5 anos, ao passo que o ingresso no arranjo protetivo atual ocorreu com mediana de 11,0 anos.
 
+Na trajetória escolar, embora a matrícula regular seja elevada ($94,9\%$, sendo $89,7\%$ na rede pública), os indicadores de qualidade e continuidade refletem o impacto das rupturas familiares: $38,5\%$ apresentam defasagem idade-série e $46,2\%$ já vivenciaram interrupção escolar, associada sobretudo a mudanças nos arranjos de cuidado.
 
+Por fim, as dimensões de medidas protetivas e rede de apoio expõem a principal lacuna identificada até o momento. Com predomínio do acolhimento institucional ($59,0\%$) sobre a guarda em família extensa ($35,9\%$) e a adoção concluída ($5,1\%$), apenas $15,4\%$ dos prontuários registram atendimento específico voltado à orfandade ou ao luto. Na avaliação técnica, a oferta desse suporte é classificada como inexistente ou insuficiente na maioria absoluta dos casos aplicáveis, dado que reforça a urgência de protocolos psicossociais específicos e da ampliação da amostra para a modelagem psicométrica (AFE/AFC e TRI) prevista para a etapa final da tese.
 
-
-
-
-
+------------------------------------------------------------------------

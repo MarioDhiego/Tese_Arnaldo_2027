@@ -1,1 +1,88 @@
-/* css styles */
+/* Importação de fontes acadêmicas de alta legibilidade */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+:root {
+  /* Paleta Universal Okabe-Ito (Colorblind-Safe - WCAG AA/AAA) */
+  --cor-primaria: #005A9C;       /* Azul institucional de alto contraste */
+  --cor-okabe-azul: #0072B2;     /* Categoria A / Positivo / Realismo */
+  --cor-okabe-laranja: #D55E00;  /* Categoria B / Negativo / Romantismo */
+  --cor-okabe-verde: #009E73;    /* Categoria C / Eixo Temático */
+  --cor-okabe-roxo: #CC79A7;     /* Categoria D / Eixo Secundário */
+  --cor-okabe-ambar: #E69F00;    /* Destaque / Alerta */
+  --raio-borda: 8px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.75;
+}
+
+code, pre {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9em;
+}
+
+/* Barra divisória com gradiente acessível */
+hr {
+  border: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--cor-primaria), var(--cor-okabe-azul));
+  margin: 2.5rem 0;
+  border-radius: 2px;
+}
+
+/* Justificação acadêmica rigorosa no corpo do texto */
+main p, main li {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+
+main h1, main h2, main h3, main h4,
+.figure-caption, figcaption,
+table p, th, td {
+  text-align: left;
+  hyphens: none;
+}
+
+/* Links sempre sublinhados no corpo do texto (não dependem apenas da cor) */
+main a:not(.btn):not(.nav-link) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+/* Cartões KPI com borda lateral espessa */
+.callout-note {
+  border-left: 5px solid var(--cor-okabe-azul) !important;
+  border-radius: var(--raio-borda);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.callout-important {
+  border-left: 5px solid var(--cor-okabe-laranja) !important;
+  border-radius: var(--raio-borda);
+}
+
+/* Indicador de foco nítido para navegação acessível */
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--cor-okabe-ambar);
+  outline-offset: 2px;
+}
+
+
+/* Estilização da imagem na barra lateral esquerda */
+.sidebar-logo {
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  margin-bottom: 0.75rem;
+  max-height: 150px;
+  object-fit: cover;
+}
+
+
+
+
+
+
