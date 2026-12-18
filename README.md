@@ -1,1 +1,0 @@
-# Tese_Arnaldo_2027
